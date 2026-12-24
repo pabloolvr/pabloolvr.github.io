@@ -935,9 +935,19 @@ nav .other-works {
 
 @media (max-width: 540px) {
     nav {
-        display: none;
-        padding: 0;
+        padding: 12px 0 0;
         width: 100%;
+    }
+
+    nav .main-works,
+    nav .other-works {
+        display: block;
+        padding-right: 0;
+    }
+
+    nav .main-works div,
+    nav .other-works div {
+        padding: 14px 0;
     }
 
     .site-header {
