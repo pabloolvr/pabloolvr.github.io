@@ -470,6 +470,14 @@ nav {
     width: 100%;
 }
 
+nav a {
+    text-decoration: none;
+}
+
+nav a[aria-current] div {
+    color: #398cff;
+}
+
 nav .main-works div {
     color: rgb(230, 230, 240);
     font-family: 'Inconsolata';
