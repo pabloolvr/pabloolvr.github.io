@@ -827,6 +827,30 @@ nav .other-works {
     height: 399px;
 }
 
+a.project-cover {
+    text-decoration: none;
+}
+
+.cover-label {
+    color: rgba(205, 207, 229, 0.8);
+    font-family: 'Inconsolata';
+    font-size: 18px;
+    line-height: 24px;
+    padding: 12px 8px 24px;
+}
+
+.cover-title {
+    color: rgb(230, 230, 240);
+    font-size: 22px;
+    font-weight: 700;
+    line-height: 28px;
+}
+
+.project-cover:hover .cover-title,
+.project-cover:focus-visible .cover-title {
+    color: #398cff;
+}
+
 .back-to-top {
     clear: both;
     display: block;
